@@ -37,7 +37,7 @@ blog_section_path = "/posts"
 back_link_text = "back"
 force_theme = false
 
-footer_copyright = "© 2025 Leni Shor"
+footer_copyright = "© 2025-2026 Leni Shor"
 footer_credits = true
 
 not_found_error_text = "404 Not Found"
